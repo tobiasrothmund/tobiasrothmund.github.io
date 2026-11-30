@@ -1,6 +1,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{{ $title := cond .IsHome site.Title (printf "%s · %s" .Title site.Title) }}
+{{ $title := cond .IsHome (.Params.seotitle | default site.Title) (printf "%s · %s" .Title site.Title) }}
 <title>{{ $title }}</title>
 {{ $desc := or .Description .Summary site.Params.description | plainify | truncate 160 }}
 <meta name="description" content="{{ $desc }}">
@@ -32,7 +32,8 @@
 {{ end }}{{ end }}
 {{ if .IsHome }}
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":{{ site.Params.name | jsonify }},"jobTitle":{{ site.Params.role | jsonify }},"affiliation":{"@type":"Organization","name":{{ site.Params.affiliation | jsonify }}},"url":{{ site.Home.Permalink | jsonify }}}
+{{- $same := slice }}{{ with site.Params.links }}{{ range slice .orcid .uni .scholar .linkedin }}{{ if . }}{{ $same = $same | append . }}{{ end }}{{ end }}{{ end -}}
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":{{ printf "%s#website" site.BaseURL }},"url":{{ site.BaseURL }},"name":{{ site.Params.name }},"inLanguage":"{{ site.Language.Lang }}","publisher":{"@id":{{ printf "%s#person" site.BaseURL }}}},{"@type":"Person","@id":{{ printf "%s#person" site.BaseURL }},"name":{{ site.Params.name }},"honorificPrefix":{{ site.Params.honorific }},"jobTitle":{{ site.Params.role }},"worksFor":{"@type":"CollegeOrUniversity","name":{{ site.Params.affiliation }},"url":"https://www.uni-jena.de/"},"url":{{ site.Home.Permalink }},"mainEntityOfPage":{{ site.Home.Permalink }}{{ with site.Params.portrait }},"image":{{ . | absURL }}{{ end }},"sameAs":{{ $same }}}]}
 </script>
 {{ end }}
 {{ if hugo.IsProduction }}{{ with site.Params.goatcounter }}
