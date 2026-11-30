@@ -1,5 +1,6 @@
 ---
 title: "Tobias Rothmund"
+seotitle: "Tobias Rothmund – Professor for Psychology of Communication and Media Use, University of Jena"
 translationKey: home
 lead: "How do people develop, evaluate and spread imaginaries about politics and society – and what can democracies learn from them?"
 logos:
