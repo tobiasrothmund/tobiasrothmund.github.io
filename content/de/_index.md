@@ -1,5 +1,7 @@
 ---
 title: "Tobias Rothmund"
+# Titel der Startseite in Suchmaschinen und Browser-Tab
+seotitle: "Tobias Rothmund – Professor für Kommunikations- und Medienpsychologie, Universität Jena"
 translationKey: home
 # Hervorgehobener erster Satz der Vorstellung auf der Startseite
 lead: "Wie entwickeln, bewerten und verbreiten Menschen Vorstellungen über Politik und Gesellschaft – und was können Demokratien daraus lernen?"
