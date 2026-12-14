@@ -14,10 +14,18 @@
 
 - type: article
   year: 2026
+  authors: Rothmund, T., Christ, O., & Walther, E.
+  title: Radicalized Voting! (De-)Radicalizing Elections?
+  venue: Social Psychology
+  volume: 57(3), 83–89
+  doi: 10.1027/1864-9335/a000613
+
+- type: article
+  year: 2026
   authors: Finn, C., Bojarskich, V., Grosche, C., Walther, E., & Rothmund, T.
   title: A Collaborative Omnibus Survey on the 2024 East German State Elections
   venue: Social Psychology
-  volume: Advance online publication
+  volume: 57(3), 90–96
   doi: 10.1027/1864-9335/a000602
   openaccess: true
 
