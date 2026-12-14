@@ -28,7 +28,7 @@ focus:
 
 Ich leite die Arbeitsgruppe für [**Kommunikations- und Medienpsychologie**](https://www.fsv.uni-jena.de/15395/kommunikations-medienpsychologie-sp-netzoeffentlichkeit-social-media) am [**Institut für Kommunikationswissenschaft**](https://www.fsv.uni-jena.de/14745/institut-fuer-kommunikations-wissenschaft-ifkw-jena) der [**Friedrich-Schiller-Universität Jena**](https://www.uni-jena.de/). Wir bilden Studierende im BA-Studiengang Kommunikationswissenschaft und im MA-Studiengang Politische Kommunikation aus.
 
-Im Exzellenzcluster [**Imaginamics**](https://www.uni-jena.de/265518/exzellenzcluster-imaginamics) der Universität Jena forsche ich seit 2026 zu Praktiken der Entstehung, Verbreitung und Gestaltung von Vorstellungen über Demokratie.
+Im Exzellenzcluster [**Imaginamics**](https://imaginamics.uni-jena.de/) der Universität Jena forsche ich seit 2026 zu Praktiken der Entstehung, Verbreitung und Gestaltung von Vorstellungen über Demokratie.
 
 Als Teil der verteilten DFG-Forschungsgruppe **Beyond Cracy** untersuche ich ab 2027 gerechtigkeitspsychologische und gesellschaftspolitische Funktionen von Verschwörungsmythen und -überzeugungen.
 
