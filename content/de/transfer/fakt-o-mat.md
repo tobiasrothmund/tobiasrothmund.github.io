@@ -1,5 +1,5 @@
 ---
-title: "Fakt-o-Mat – Teste dein politisches Faktenwissen"
+title: "Fakt-o-Mat – Teste deine politische Voreingenommenheit"
 short: "Fakt-o-Mat"
 image: /images/projekte/fom-ms-rgb.png
 imagealt: "Logo des Fakt-o-Mat: „24 Fragen. 24 Fakten.“"
@@ -19,7 +19,7 @@ funding: "[SensipoV-Projekt](/forschung/sensipov/) und KomRex"
 website: "https://www.fakt-o-mat.de/"
 websitelabel: "Link"
 websitetext: "Zum Fakt-o-Mat"
-summary: "Wie sehr beeinflusst die eigene Meinung zu kontroversen politischen Themen den Blick auf die Fakten? Der Fakt-o-Mat macht es in einem kurzen Online-Quiz erfahrbar."
+summary: "Der Fakt-o-Mat ist ein interaktives Online-Quiz, mit dem Nutzerinnen und Nutzer ihre politische Voreingenommenheit testen können."
 ---
 Der Fakt-o-Mat ist ein interaktives Online-Quiz, mit dem Nutzerinnen und Nutzer ihr politisches Faktenwissen testen können. In 24 Fragen zu zwei kontroversen politischen Themen zeigt er, wie stark die eigene Meinung beeinflussen kann, welche Fakten man für wahr hält – und hilft dabei zu erkennen, wo ein Fakt endet und eine Meinung beginnt.
 
