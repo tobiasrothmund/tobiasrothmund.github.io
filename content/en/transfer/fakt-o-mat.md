@@ -1,5 +1,5 @@
 ---
-title: "Fakt-o-Mat – Test Your Political Fact Knowledge"
+title: "Fakt-o-Mat – Test Your Political Bias"
 short: "Fakt-o-Mat"
 image: /images/projekte/fom-ms-rgb.png
 imagealt: "Fakt-o-Mat logo: „24 Fragen. 24 Fakten.“ (24 questions. 24 facts.)"
@@ -19,7 +19,7 @@ funding: "[SensipoV project](/en/research/sensipov/) and KomRex"
 website: "https://www.fakt-o-mat.de/"
 websitelabel: "Link"
 websitetext: "Go to the Fakt-o-Mat (in German)"
-summary: "How much does your opinion on controversial political issues shape how you see the facts? The Fakt-o-Mat lets you find out in a short online quiz."
+summary: "The Fakt-o-Mat is an interactive online quiz that lets users test their own political bias."
 ---
 The Fakt-o-Mat is an interactive online quiz in which users can test their political fact knowledge. With 24 questions on two controversial political topics, it shows how strongly one's own opinion can influence which facts one believes to be true – and helps users recognise where a fact ends and an opinion begins.
 
